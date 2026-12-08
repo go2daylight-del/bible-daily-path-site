@@ -22,30 +22,57 @@
 
 <section id="ru">
 <h1>Политика конфиденциальности приложения Bible: Daily Path</h1>
-<p class="meta">Дата вступления в силу: 13 ноября 2026 г.<br>Разработчик: kawaii interactive<br>Контакт: <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a></p>
-
+<p class="meta">Дата вступления в силу: 9 декабря 2026 г.<br>Разработчик: kawaii interactive, Казахстан<br>Контакт: <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a></p>
 <h2>Коротко</h2>
-<p>Тексты Библии и иллюстрации находятся в приложении, читать можно без интернета. Чтобы прогресс чтения был доступен на всех ваших устройствах, он сохраняется в вашем аккаунте на серверах Google Firebase. Приложение не показывает рекламу, не продаёт данные и не передаёт их третьим лицам для рекламы.</p>
-
+<p>Тексты Библии и иллюстрации лежат внутри приложения, читать можно без интернета. Если вы входите через Google, ваш прогресс, закладки, заметки и настройки сохраняются в нашем облаке (Google Firebase, Европа), чтобы синхронизироваться между устройствами. Мы собираем обезличенную статистику использования через Google Firebase Analytics — без текстов, заметок и рекламного идентификатора. В приложении нет рекламы, мы не продаём и не передаём данные третьим лицам для рекламы.</p>
 <h2>Какие данные обрабатываются</h2>
-<p><b>Аккаунт.</b> При входе через Google сервис Firebase Authentication (Google) создаёт учётную запись и хранит ваш идентификатор, адрес электронной почты, имя и ссылку на фотографию профиля Google. В приложении показываются только имя и почта.</p>
-<p><b>Прогресс чтения.</b> Отметки о прочитанных шагах и главах, дни чтения, место остановки, выбранный темп и тексты открыток хранятся на устройстве и в базе Google Firebase (Cloud Firestore), в записи, привязанной к вашему аккаунту. Доступ к записи есть только у вас.</p>
-<p><b>Только на устройстве.</b> Настройки текста, выбранный перевод и язык приложения, время напоминаний.</p>
-<p><b>Покупки.</b> Покупка «Полный путь» и поддержка проекта оплачиваются через Google Play. Платёжные данные обрабатывает Google по своей политике конфиденциальности; приложение получает от Google Play только подтверждение покупки.</p>
-<p><b>Открытки.</b> Когда вы отправляете открытку, изображение передаётся в то приложение, которое вы сами выбрали в системном окне «Поделиться».</p>
-<p>Приложение не собирает геолокацию, контакты, фотографии и рекламный идентификатор, не использует сторонние аналитические и рекламные сервисы.</p>
-
+<p><b>Данные на устройстве.</b> Без входа в аккаунт прогресс и настройки хранятся только на вашем устройстве. Своё фото для аватара всегда хранится только на устройстве (см. «Аватар»).</p>
+<p><b>Вход через Google.</b> Если вы входите через аккаунт Google, приложение получает от Google ваше имя, адрес электронной почты и идентификатор аккаунта. Они нужны, чтобы показать ваш профиль и чтобы сохранять и синхронизировать прогресс между устройствами.</p>
+<p><b>Облако (Google Firebase, Cloud Firestore, Европа).</b> После входа приложение хранит в облаке одну запись, привязанную к вашему аккаунту, и читать её можете только вы. В ней:</p>
+<ul>
+<li>отмеченные прочитанные главы и шаги, текущее место чтения, серия дней;</li>
+<li>выбранный темп чтения и напоминания;</li>
+<li>сохранённые открытки;</li>
+<li>закладки и тексты ваших заметок;</li>
+<li>полученные промокоды и отметки об их использовании;</li>
+<li>выбор аватара (номер готового рисунка);</li>
+<li>служебные отметки: пройден ли первый запуск, показывались ли подсказки и окно оценки, закрытые части пути.</li>
+</ul>
+<p>Эти данные нужны только для синхронизации между вашими устройствами и для восстановления после переустановки. Мы не читаем ваши заметки и не используем их ни для чего другого.</p>
+<p><b>Покупки.</b> Покупка «Полный путь» и поддержка проекта оплачиваются через Google Play. Платёжные данные (карта, счёт) обрабатывает Google; приложение их не видит и получает только подтверждение покупки.</p>
+<p><b>Промокоды за поддержку.</b> За пожертвование вы получаете промокод Google Play на полную версию, для себя или в подарок другому человеку. Для этого приложение отправляет на наш сервер (Google Cloud Functions, Европа) токен покупки. Сервер проверяет покупку в Google Play и сохраняет: хеш токена (SHA-256), идентификатор вашего аккаунта в приложении (если вы вошли), выданный промокод, номер заказа и время. Сам токен покупки не хранится. Эти сведения нужны, чтобы выдать один код за одну покупку; они хранятся до 2 лет. Полученные коды также входят в облачную запись, описанную выше.</p>
+<p><b>Аватар.</b> Можно выбрать готовый рисунок или своё фото. Фото выбирается системным окном выбора, приложение не запрашивает доступ к вашим фотографиям. Оно хранится только на вашем телефоне (уменьшенной копией) и никуда не отправляется. В облако попадает только выбор готового рисунка.</p>
+<p><b>Оценка приложения.</b> Окно оценки показывает Google Play. Приложение не узнаёт, какую оценку вы поставили.</p>
+<p><b>Внешние ссылки.</b> Параллельные места и сведения об источниках ведут на сторонние сайты (например, openbible.info) и открываются в браузере только по вашему нажатию. На этих сайтах действуют их собственные правила.</p>
+<p><b>Обезличенная статистика использования.</b> Чтобы понимать, какие части приложения работают, а какие нет, мы используем сервис Google Firebase Analytics. Он получает сведения о таких действиях:</p>
+<ul>
+<li>открыт шаг, пройден шаг, отмечен или снят отметкой «Шаг прочитан», пройдена часть пути (с номером шага или части);</li>
+<li>открыт экран покупки «Полный путь» (и из какого места приложения вы на него пришли);</li>
+<li>начало покупки и её итог: оплачена, отменена, не удалась;</li>
+<li>пожертвование (и выбранный размер);</li>
+<li>нажатие «Восстановить покупку»;</li>
+<li>отправка открытки, стиха, части пути (с номером шага или части);</li>
+<li>добавление закладки или заметки (без их содержания);</li>
+<li>настройка темпа чтения, включение и выключение напоминаний, нажатие на напоминание или виджет, добавление виджета;</li>
+<li>завершение первого запуска, успешный вход, длина серии дней.</li>
+</ul>
+<p>Эти сведения не содержат ваших имени, почты и текстов. Не передаются: тексты и заметки, подписи на открытках, выбранные стихи, рекламный идентификатор и Android ID. Идентификатор пользователя (User ID) мы не задаём, поэтому статистика не связывается с вашим аккаунтом Google и с входом в приложение.</p>
+<p>Сам Firebase Analytics автоматически собирает случайный идентификатор установки приложения (он создаётся при установке и сбрасывается при переустановке), общие сведения об устройстве (модель, язык), версию Android и версию приложения, а также приблизительное расположение (страна или регион), определяемое по IP-адресу. Мы не используем эти сведения для рекламы, не включаем персонализацию рекламы и не передаём статистику рекламным сервисам.</p>
+<p>Обработчик данных — Google (Firebase). Подробнее: <a href="https://policies.google.com/privacy">Политика конфиденциальности Google</a> и <a href="https://firebase.google.com/support/privacy">Конфиденциальность и безопасность в Firebase</a>.</p>
+<p>Срок хранения: данные статистики хранятся в Google Analytics в течение 14 месяцев, после чего удаляются автоматически.</p>
+<p>Отключить статистику: отдельного переключателя в приложении нет. Если вы не хотите, чтобы статистика собиралась, удалите приложение с устройства.</p>
+<p>Приложение не собирает геолокацию (кроме приблизительной страны или региона по IP-адресу в статистике Firebase, см. выше), контакты, ваши фотографии и рекламный идентификатор, не показывает рекламу и не использует рекламные сервисы. Данные передаются по защищённому соединению (HTTPS). Сторонние сервисы, которые получают данные: Google (вход, Google Play, Firebase). Другим третьим лицам мы данные не передаём.</p>
 <h2 id="delete">Удаление аккаунта и данных</h2>
 <ul>
-<li>В приложении: «Профиль» → «Удалить аккаунт». Учётная запись и запись с прогрессом удаляются с серверов, данные на устройстве стираются, вход через Google отменяется.</li>
-<li>Без приложения: напишите на <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a> с адреса, под которым вы входили, и укажите, что хотите удалить аккаунт Bible: Daily Path. Аккаунт и все связанные данные будут удалены в течение 30 дней.</li>
-<li>Удаление приложения с устройства стирает данные на устройстве, но не аккаунт.</li>
+<li>В приложении: Профиль → «Удалить аккаунт». Облачная запись (прогресс, закладки, заметки, настройки, коды, выбор аватара) и аккаунт приложения удаляются сразу.</li>
+<li>Без приложения: напишите на <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a> с адреса аккаунта Google, который вы использовали для входа. Запрос будет выполнен в течение 30 дней.</li>
+<li>Запись о выданном промокоде: при удалении аккаунта связь этой записи с аккаунтом (идентификатор аккаунта) удаляется сразу. Сама запись (хеш токена покупки, код, номер заказа) хранится до 2 лет с момента выдачи и затем удаляется автоматически. Она нужна, чтобы один код не был выдан дважды за одну покупку.</li>
+<li>Удаление приложения с устройства удаляет все данные, которые хранятся на устройстве (включая своё фото аватара), и прекращает сбор статистики. Облачная запись при этом остаётся, пока вы не удалите аккаунт.</li>
+<li>Статистика Firebase Analytics обезличена и не связана с аккаунтом, поэтому удаление аккаунта её не затрагивает. Она хранится 14 месяцев и затем удаляется автоматически.</li>
 </ul>
 <p>Покупки привязаны к вашему аккаунту Google Play и регулируются правилами Google.</p>
-
 <h2>Дети</h2>
 <p>Приложение не предназначено специально для детей младше 13 лет и не собирает их персональные данные.</p>
-
 <h2>Изменения</h2>
 <p>Новая редакция политики публикуется на этой странице с новой датой вступления в силу.</p>
 </section>
@@ -54,30 +81,57 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy — Bible: Daily Path</h1>
-<p class="meta">Effective date: November 13, 2026<br>Developer: kawaii interactive<br>Contact: <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a></p>
-
+<p class="meta">Effective date: December 9, 2026<br>Developer: kawaii interactive, Kazakhstan<br>Contact: <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a></p>
 <h2>In short</h2>
-<p>Bible texts and illustrations are inside the app, so you can read offline. To make your reading progress available on all your devices, it is saved to your account on Google Firebase servers. The app shows no advertising, does not sell data and does not share it with third parties for advertising.</p>
-
-<h2>Data that is processed</h2>
-<p><b>Account.</b> When you sign in with Google, Firebase Authentication (Google) creates an account and stores your identifier, email address, name and the link to your Google profile photo. The app shows only your name and email.</p>
-<p><b>Reading progress.</b> Completed steps and chapters, reading days, your reading position, chosen pace and postcard texts are stored on the device and in Google Firebase (Cloud Firestore), in a record tied to your account. Only you have access to it.</p>
-<p><b>On the device only.</b> Text settings, the chosen translation and app language, reminder time.</p>
-<p><b>Purchases.</b> The "Full Path" purchase and project support are paid through Google Play. Payment details are handled by Google under its own privacy policy; the app only receives a purchase confirmation from Google Play.</p>
-<p><b>Postcards.</b> When you send a postcard, the image is passed to the app you choose in the system share sheet.</p>
-<p>The app does not collect location, contacts, photos or the advertising ID, and uses no third-party analytics or advertising services.</p>
-
-<h2>Deleting your account and data</h2>
+<p>Bible texts and illustrations are inside the app, so you can read without internet. If you sign in with Google, your progress, bookmarks, notes and settings are saved in our cloud (Google Firebase, Europe) so they sync between your devices. We collect anonymous usage statistics through Google Firebase Analytics, without any texts, notes or advertising ID. There is no advertising, and we do not sell or share data with third parties for advertising.</p>
+<h2>Data we process</h2>
+<p><b>On-device data.</b> Without signing in, your progress and settings stay only on your device. A photo you choose for your avatar always stays only on your device (see "Avatar").</p>
+<p><b>Google sign-in.</b> If you sign in with a Google account, the app receives your name, email address and account identifier from Google. They are used to show your profile and to save and sync your progress across devices.</p>
+<p><b>Cloud (Google Firebase, Cloud Firestore, Europe).</b> After you sign in, the app keeps one record in the cloud tied to your account, and only you can read it. It contains:</p>
 <ul>
-<li>In the app: Profile → "Delete account". The account and the progress record are removed from the servers, data on the device is erased and the Google sign-in is cleared.</li>
-<li>Without the app: write to <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a> from the address you signed in with and say you want your Bible: Daily Path account deleted. The account and all related data are deleted within 30 days.</li>
-<li>Uninstalling the app erases the data on the device, but not the account.</li>
+<li>completed chapters and steps, your current reading place, daily streak;</li>
+<li>your chosen reading pace and reminders;</li>
+<li>saved postcards;</li>
+<li>bookmarks and the text of your notes;</li>
+<li>received promo codes and whether they were used;</li>
+<li>your avatar choice (the number of a ready-made picture);</li>
+<li>service flags: whether the first-run setup is done, whether tips and the rating prompt were shown, completed parts of the path.</li>
+</ul>
+<p>This data is used only to sync between your devices and to restore it after a reinstall. We do not read your notes and do not use them for anything else.</p>
+<p><b>Purchases.</b> The "Full Path" purchase and project support are paid through Google Play. Payment details (card, account) are handled by Google; the app does not see them and only receives a purchase confirmation.</p>
+<p><b>Promo codes for support.</b> For a donation you get a Google Play promo code for the full version, for yourself or as a gift to someone else. For this the app sends the purchase token to our server (Google Cloud Functions, Europe). The server checks the purchase with Google Play and stores: a hash of the token (SHA-256), your in-app account identifier (if you are signed in), the issued promo code, the order number and the time. The purchase token itself is not stored. This is needed to issue one code per purchase; it is kept for up to 2 years. Received codes are also part of the cloud record described above.</p>
+<p><b>Avatar.</b> You can choose a ready-made picture or your own photo. The photo is picked with the system picker; the app does not ask for access to your photos. It is stored only on your phone (as a reduced copy) and is never sent anywhere. Only the choice of a ready-made picture goes to the cloud.</p>
+<p><b>App rating.</b> The rating dialog is shown by Google Play. The app does not learn the rating you give.</p>
+<p><b>External links.</b> Parallel passages and source credits link to third-party sites (for example, openbible.info) and open in your browser only when you tap them. Those sites have their own policies.</p>
+<p><b>Anonymous usage statistics.</b> To understand which parts of the app work and which do not, we use Google Firebase Analytics. It receives information about these actions:</p>
+<ul>
+<li>a step is opened, completed, marked or unmarked as read, a part of the path is completed (with the step or part number);</li>
+<li>the "Full Path" purchase screen is opened (and where in the app you came from);</li>
+<li>a purchase is started and its outcome: paid, cancelled, failed;</li>
+<li>a donation (and the size chosen);</li>
+<li>tapping "Restore purchase";</li>
+<li>sharing a postcard, a verse or a part of the path (with the step or part number);</li>
+<li>adding a bookmark or a note (without their content);</li>
+<li>setting the reading pace, turning reminders on or off, tapping a reminder or the widget, adding the widget;</li>
+<li>finishing the first-run setup, a successful sign-in, the length of the daily streak.</li>
+</ul>
+<p>This information does not contain your name, email or any texts. We do not send: texts and notes, postcard captions, selected verses, the advertising ID or the Android ID. We do not set a User ID, so the statistics are not linked to your Google account or to your sign-in in the app.</p>
+<p>Firebase Analytics itself automatically collects a random app-instance identifier (created at installation and reset on reinstall), general device information (model, language), the Android and app versions, and an approximate location (country or region) derived from the IP address. We do not use this information for advertising, do not enable ad personalization and do not pass the statistics to advertising services.</p>
+<p>The data processor is Google (Firebase). More: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<p>Retention: statistics are kept in Google Analytics for 14 months and are then deleted automatically.</p>
+<p>Opting out: there is no separate switch in the app. If you do not want statistics collected, uninstall the app from your device.</p>
+<p>The app does not collect location (other than the approximate country or region derived from the IP address in Firebase statistics, see above), contacts, your photos or the advertising ID, shows no advertising and uses no advertising services. Data is sent over a secure connection (HTTPS). The third-party services that receive data are Google's (sign-in, Google Play, Firebase). We do not share data with any other third parties.</p>
+<h2 id="delete-en">Deleting your account and data</h2>
+<ul>
+<li>In the app: Profile → "Delete account". The cloud record (progress, bookmarks, notes, settings, codes, avatar choice) and the app account are deleted immediately.</li>
+<li>Without the app: write to <a href="mailto:go2daylight@gmail.com">go2daylight@gmail.com</a> from the email of the Google account you used to sign in. Requests are completed within 30 days.</li>
+<li>The record of an issued promo code: when you delete your account, the link between this record and the account (the account identifier) is removed immediately. The record itself (purchase-token hash, code, order number) is kept for up to 2 years from issue and is then deleted automatically. It is needed so that one code is not issued twice for one purchase.</li>
+<li>Uninstalling the app removes all data stored on the device (including your avatar photo) and stops statistics collection. The cloud record stays until you delete your account.</li>
+<li>Firebase Analytics statistics are anonymous and not linked to your account, so deleting the account does not affect them. They are kept for 14 months and then deleted automatically.</li>
 </ul>
 <p>Purchases are tied to your Google Play account and governed by Google's terms.</p>
-
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not collect their personal data.</p>
-
 <h2>Changes</h2>
 <p>Updated versions of this policy are published on this page with a new effective date.</p>
 </section>
