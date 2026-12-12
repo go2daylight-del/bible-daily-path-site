@@ -106,6 +106,59 @@
      "text_ko": "진행 상황이 바로 보여요. 로그아웃과 일기장 사본, 삭제는 ‘계정과 데이터’에 있어요."
     }
    ]
+  },
+  "37": {
+   "code": 37,
+   "name": "0.9.22",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "books",
+     "title_ru": "Новая вкладка «Библия»",
+     "title_en": "A new Bible tab",
+     "text_ru": "Книги собраны по группам, поиск понимает «Ин 3:16», а перевод можно выбрать на 29 языках.",
+     "text_en": "Books are arranged in groups, search understands “John 3:16”, and you can choose a translation in 29 languages.",
+     "title_ko": "새로워진 성경 탭",
+     "text_ko": "책이 묶음별로 정리되고, ‘요 3:16’처럼 검색할 수 있어요. 번역본은 29개 언어에서 고를 수 있어요."
+    },
+    {
+     "img": "journal",
+     "title_ru": "Вкладка «Моё»",
+     "title_en": "The Mine tab",
+     "text_ru": "Дневники, открытки и стихи, которые вы учите, теперь в одном месте.",
+     "text_en": "Your journals, postcards and the verses you are learning are now in one place.",
+     "title_ko": "‘내 기록’ 탭",
+     "text_ko": "일기장과 엽서, 외우는 구절을 이제 한곳에서 볼 수 있어요."
+    },
+    {
+     "img": "card",
+     "title_ru": "Своя обложка дневника",
+     "title_en": "Your own journal cover",
+     "text_ru": "Открытку за пройденный шаг можно поставить на обложку: «Ещё» → «Оформление».",
+     "text_en": "Put a postcard from a finished step on the cover: More → Design.",
+     "title_ko": "나만의 일기장 표지",
+     "text_ko": "마친 단계의 엽서를 표지로 쓸 수 있어요: ‘더보기’ → ‘꾸미기’."
+    },
+    {
+     "img": "app",
+     "title_ru": "Окна в одном стиле",
+     "title_en": "Panels in one style",
+     "text_ru": "Кнопки всегда внизу под рукой, а закрыть окно можно движением вниз.",
+     "text_en": "Buttons are always at the bottom, and you can close a panel by swiping down.",
+     "title_ko": "하나로 맞춘 창",
+     "text_ko": "버튼은 언제나 아래에 있고, 아래로 쓸어내리면 창이 닫혀요."
+    },
+    {
+     "img": "tone",
+     "title_ru": "Корейский язык",
+     "title_en": "Now in Korean",
+     "text_ru": "Приложение теперь есть и на корейском, пока в пробной версии: Профиль → Язык приложения.",
+     "text_en": "The app is now available in Korean as a beta: Profile → App language.",
+     "title_ko": "이제 한국어로",
+     "text_ko": "앱을 한국어로 쓸 수 있어요. 아직 시험판이에요: 프로필 → 앱 언어."
+    }
+   ]
   }
  }
 }
