@@ -1,0 +1,111 @@
+{
+ "_comment": "Bible: Daily Path — «Что нового» для окна обновления в приложении (Updates.kt). Ключ — versionCode. critical: true — «Важное исправление» без «Позже»; minCode — версии ниже обязаны обновиться. img — ключ встроенной иллюстрации (journal, tone, books, card, app) или https://go2daylight-del.github.io/... картинка.",
+ "versions": {
+  "33": {
+   "code": 33,
+   "name": "0.9.18",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "journal",
+     "title_ru": "Пишите как в заметках",
+     "title_en": "Write like in notes",
+     "text_ru": "Нажали — и пишете. Фото и стих встают туда, где курсор, а панель над клавиатурой всегда под рукой.",
+     "text_en": "Tap and write. Photos and verses go right where the cursor is, and the toolbar above the keyboard is always at hand.",
+     "title_ko": "메모장처럼 편하게 쓰세요",
+     "text_ko": "누르면 바로 쓸 수 있어요. 사진과 구절은 커서가 있는 곳에 들어가고, 키보드 위 도구 막대는 언제나 가까이 있어요."
+    },
+    {
+     "img": "books",
+     "title_ru": "Записи и молитвы в одной книге",
+     "title_en": "Entries and prayers in one book",
+     "text_ru": "В дневнике две вкладки — «Записи» и «Молитвы». И цвет страницы под настроение дня.",
+     "text_en": "Your journal has two tabs: Entries and Prayers. Plus a page color for the mood of the day.",
+     "title_ko": "기록과 기도를 한 권에",
+     "text_ko": "일기장에 ‘기록’과 ‘기도’ 두 탭이 있어요. 하루의 마음에 맞춘 페이지 색도 있어요."
+    },
+    {
+     "img": "app",
+     "title_ru": "Проповеди: пункты, метки и кафедра",
+     "title_en": "Sermons: points, labels and pulpit",
+     "text_ru": "Пишите проповедь сплошным текстом, отмечайте пункты и ключевые фразы. На кафедре листайте касанием.",
+     "text_en": "Write your sermon as flowing text, mark points and key phrases. At the pulpit, turn with a tap.",
+     "title_ko": "설교: 대지, 라벨, 강단 모드",
+     "text_ko": "설교를 이어지는 글로 쓰고 대지와 핵심 문구를 표시하세요. 강단에서는 눌러서 넘기세요."
+    },
+    {
+     "img": "tone",
+     "title_ru": "Фон страницы для чтения",
+     "title_en": "Page background for reading",
+     "text_ru": "Если кремовый не подходит — выберите белый, серый, льняной или старинный в «Аа».",
+     "text_en": "If cream is not for you, choose white, gray, linen or antique in Aa.",
+     "title_ko": "읽기용 페이지 배경",
+     "text_ko": "크림색이 맞지 않으면 ‘가’에서 흰색, 회색, 리넨색, 고풍스러운 색을 골라 보세요."
+    },
+    {
+     "img": "card",
+     "title_ru": "Шаг засчитан, когда дочитали",
+     "title_en": "A step counts once you finish it",
+     "text_ru": "Дошли до конца — шаг отмечен, и сразу открытка на память.",
+     "text_en": "Reach the end and the step is marked, with a postcard to keep.",
+     "title_ko": "끝까지 읽으면 단계 완료",
+     "text_ko": "끝까지 읽으면 단계가 표시되고 바로 기념 엽서가 나와요."
+    }
+   ]
+  },
+  "35": {
+   "code": 35,
+   "name": "0.9.20",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "app",
+     "title_ru": "Новый облик",
+     "title_en": "A fresh look",
+     "text_ru": "Цвета, шрифты и кнопки теперь в одном стиле. Всё осталось на привычных местах.",
+     "text_en": "Colors, fonts and buttons now share one style. Everything is still where you expect it.",
+     "title_ko": "새로운 디자인",
+     "text_ko": "색상과 글꼴, 버튼을 하나의 스타일로 맞췄어요. 메뉴 위치는 그대로예요."
+    },
+    {
+     "img": "tone",
+     "title_ru": "Тёмно-синяя тема",
+     "title_en": "Deep blue dark theme",
+     "text_ru": "Вечером читать спокойнее: тёмная тема стала глубокого синего цвета. Включается в профиле, пункт «Тема».",
+     "text_en": "Evening reading is calmer: the dark theme is now a deep blue. Turn it on in Profile, under Theme.",
+     "title_ko": "짙은 남색 테마",
+     "text_ko": "어두운 테마가 깊은 남색으로 바뀌어 저녁에 더 편안하게 읽을 수 있어요. 프로필의 ‘테마’에서 켤 수 있어요."
+    },
+    {
+     "img": "card",
+     "title_ru": "Чтение — одной кнопкой",
+     "title_en": "Reading in one tap",
+     "text_ru": "На обложке шага появилась кнопка «Начать чтение»: она ведёт сразу к тексту.",
+     "text_en": "The step cover now has a Start reading button that takes you straight to the text.",
+     "title_ko": "버튼 하나로 바로 읽기",
+     "text_ko": "단계 표지에 ‘읽기 시작’ 버튼이 생겼어요. 누르면 바로 본문으로 이동해요."
+    },
+    {
+     "img": "books",
+     "title_ru": "Недавний ответ на молитву",
+     "title_en": "Your recent answer",
+     "text_ru": "Под просьбами в дневнике виден последний ответ, чтобы легче было молиться дальше.",
+     "text_en": "Below your requests in the journal you now see the latest answer, to encourage you to keep praying.",
+     "title_ko": "최근에 응답받은 기도",
+     "text_ko": "일기장의 기도 제목 아래에 가장 최근의 응답이 보여요. 계속 기도하는 데 힘이 되도록요."
+    },
+    {
+     "img": "journal",
+     "title_ru": "Профиль стал проще",
+     "title_en": "A simpler profile",
+     "text_ru": "Прогресс виден сразу, а выход, копия дневников и удаление — в разделе «Аккаунт и данные».",
+     "text_en": "Your progress is right at the top, while sign-out, backup and deletion live in Account and data.",
+     "title_ko": "더 간단해진 프로필",
+     "text_ko": "진행 상황이 바로 보여요. 로그아웃과 일기장 사본, 삭제는 ‘계정과 데이터’에 있어요."
+    }
+   ]
+  }
+ }
+}
