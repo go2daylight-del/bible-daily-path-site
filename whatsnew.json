@@ -159,6 +159,50 @@
      "text_ko": "앱을 한국어로 쓸 수 있어요. 아직 시험판이에요: 프로필 → 앱 언어."
     }
    ]
+  },
+  "48": {
+   "code": 48,
+   "name": "0.9.33",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "app",
+     "title_ru": "Вкладка «Слушать»",
+     "title_en": "The Listen tab",
+     "text_ru": "Размышления для сна и на трудную минуту, музыка и звуки природы. Играют с выключенным экраном, есть таймер сна. 5 прослушиваний бесплатно.",
+     "text_en": "Sleep music and nature sounds. They play with the screen off, with a sleep timer.",
+     "title_ko": "듣기 탭",
+     "text_ko": "수면 음악과 자연의 소리가 있어요. 화면이 꺼져도 재생되고 수면 타이머가 있어요."
+    },
+    {
+     "img": "card",
+     "title_ru": "Планы чтения",
+     "title_en": "Reading Plans",
+     "text_ru": "17 планов: от пяти дней до всей Библии. Короткое введение, текст и один вопрос на каждый день. Все бесплатные.",
+     "text_en": "17 plans, from five days to the whole Bible. A short introduction, the text and one question for each day. All free.",
+     "title_ko": "읽기 계획",
+     "text_ko": "닷새부터 성경 전체까지 17가지 계획이 있어요. 날마다 짧은 소개와 본문, 질문 하나가 있어요. 모두 무료예요."
+    },
+    {
+     "img": "books",
+     "title_ru": "Новая главная «Мой день»",
+     "title_en": "A new home: My Day",
+     "text_ru": "Слово дня — и те, что вы пропустили, планы, которые вы читаете, и цвета утра, дня и вечера.",
+     "text_en": "The Word of the Day, along with any you missed, the plans you are reading, and colors for morning, afternoon and evening.",
+     "title_ko": "새로운 첫 화면 ‘나의 하루’",
+     "text_ko": "오늘의 말씀과 놓친 날의 말씀, 지금 읽는 계획, 그리고 아침과 오후와 저녁의 색을 담았어요."
+    },
+    {
+     "img": "journal",
+     "title_ru": "Уведомления — как удобно вам",
+     "title_en": "Notifications your way",
+     "text_ru": "Слово дня, запись в дневник и план: у каждого свой переключатель и своё время. Настройки — в профиле.",
+     "text_en": "Word of the Day, journal entry and plan: each has its own switch and time. Find them in your profile.",
+     "title_ko": "내게 맞는 알림",
+     "text_ko": "오늘의 말씀, 일기, 계획마다 따로 켜고 시간을 정할 수 있어요. 프로필에서 설정하세요."
+    }
+   ]
   }
  }
 }
