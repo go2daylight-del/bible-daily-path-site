@@ -203,6 +203,50 @@
      "text_ko": "오늘의 말씀, 일기, 계획마다 따로 켜고 시간을 정할 수 있어요. 프로필에서 설정하세요."
     }
    ]
+  },
+  "99": {
+   "code": 99,
+   "name": "0.9.84",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "jlook",
+     "title_ru": "Вид дневника",
+     "title_en": "Journal look",
+     "text_ru": "Нажмите шестерёнку на обложке и выберите один из шести готовых стилей. Или соберите свой: обложка, бумага, линии и узор.",
+     "text_en": "Tap the gear on the cover and pick one of six ready styles. Or make your own: cover, paper, lines and pattern.",
+     "title_ko": "일기장 모양",
+     "text_ko": "표지의 톱니바퀴를 눌러 준비된 여섯 가지 스타일 중 하나를 고르세요. 표지, 종이, 줄, 무늬를 직접 골라 꾸밀 수도 있습니다."
+    },
+    {
+     "img": "journal",
+     "title_ru": "Молитвы — в одном списке",
+     "title_en": "All your prayers in one list",
+     "text_ru": "Раздел «Молитвы» теперь рядом с дневниками. Каждый день сверху несколько молитв, а ответы собраны по датам. Названия видны только внутри раздела.",
+     "text_en": "Prayers now sit next to your journals. A few prayers come first each day, and answers are gathered by date. Their titles are seen only inside this section.",
+     "title_ko": "기도가 한 목록에",
+     "text_ko": "“기도”가 이제 일기장 옆에 있어요. 날마다 기도 몇 개가 위에 놓이고, 응답은 날짜별로 모여요. 제목은 이 안에서만 보여요."
+    },
+    {
+     "img": "voice",
+     "title_ru": "Запишите голосом",
+     "title_en": "Write with your voice",
+     "text_ru": "Нажмите «Голос» над клавиатурой и говорите: текст появится в дневнике. А если не знаете, с чего начать, выберите «Форму».",
+     "text_en": "Tap “Voice” above the keyboard and speak: the text appears in your journal. Not sure where to begin? Choose “Form”.",
+     "title_ko": "목소리로 기록하세요",
+     "text_ko": "키보드 위의 “음성”을 누르고 말하면 글이 일기장에 나타나요. 무엇부터 쓸지 모르겠다면 “양식”을 골라 보세요."
+    },
+    {
+     "img": "byb",
+     "title_ru": "Записи по местам Библии",
+     "title_en": "Entries by Bible place",
+     "text_ru": "В оглавлении дневника есть вид «По Библии». А в чтении у стиха, о котором вы писали, стоит тихая метка.",
+     "text_en": "The journal’s contents now have a “By Bible” view. And as you read, a quiet mark stands by the verses you wrote about.",
+     "title_ko": "성경별 기록",
+     "text_ko": "일기장 차례에 “성경별” 보기가 생겼어요. 읽을 때는 기록을 남긴 구절 옆에 작은 표시가 보여요."
+    }
+   ]
   }
  }
 }
