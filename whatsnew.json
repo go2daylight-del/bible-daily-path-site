@@ -247,6 +247,41 @@
      "text_ko": "일기장 차례에 “성경별” 보기가 생겼어요. 읽을 때는 기록을 남긴 구절 옆에 작은 표시가 보여요."
     }
    ]
+  },
+  "125": {
+   "code": 125,
+   "name": "0.9.110",
+   "critical": false,
+   "minCode": 0,
+   "pages": [
+    {
+     "img": "church",
+     "title_ru": "Моя церковь",
+     "title_en": "My church",
+     "text_ru": "Создайте церковь или войдите в неё по QR-коду. Календарь событий, песни и программа служения — в одном месте. Раздел в профиле.",
+     "text_en": "Create a church or join one with a QR code. The calendar, songs and service programme are in one place. Find it in your profile.",
+     "title_ko": "우리 교회",
+     "text_ko": "교회를 만들거나 QR 코드로 가입하세요. 일정, 찬양, 예배 순서를 한곳에서 볼 수 있어요. 프로필에서 찾을 수 있습니다."
+    },
+    {
+     "img": "chshow",
+     "title_ru": "Служение на экране",
+     "title_en": "Your service on the screen",
+     "text_ru": "Соберите программу: песни, отрывки, объявления. Слайды показываются на проекторе, а листаете вы с телефона. Работает и без интернета.",
+     "text_en": "Put together a programme: songs, passages, announcements. The slides go to the projector and you turn them from your phone. It works without internet too.",
+     "title_ko": "예배를 화면에",
+     "text_ko": "찬양, 말씀, 광고로 순서지를 만드세요. 슬라이드는 프로젝터에 나오고 휴대폰으로 넘깁니다. 인터넷 없이도 됩니다."
+    },
+    {
+     "img": "alarm",
+     "title_ru": "Будильник со Словом дня",
+     "title_en": "Alarm with the Word of the Day",
+     "text_ru": "Утро начинается со стиха. Будильник включается на главной, рядом со Словом дня, а мелодию и громкость вы выбираете сами.",
+     "text_en": "Start the morning with a verse. Turn the alarm on from the home screen, next to the Word of the Day, and choose the melody and volume.",
+     "title_ko": "오늘의 말씀 알람",
+     "text_ko": "말씀으로 아침을 시작하세요. 홈 화면의 오늘의 말씀 옆에서 알람을 켜고, 멜로디와 음량을 직접 고를 수 있어요."
+    }
+   ]
   }
  }
 }
